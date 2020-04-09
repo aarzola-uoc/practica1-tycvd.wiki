@@ -14,7 +14,7 @@ La estructura de directorios y ficheros elegida para el repositorio ha sido la s
 práctica.
      * **practica1.Rmd**: plantilla generadora del fichero pdf con las respuestas.
 * `/csv`
-     * **euroliga.csv**: fichero csv con los datos de los partidos de euroliga obtenidos a través del _script_ de Python.
-     * **euroliga_players.csv**: fichero csv con las estadísticas de los jugadores de euroliga obtenidos a través del _script_ de Python.
+     * **Euroleague_Scoreboards.csv**: fichero csv con los datos de los partidos de euroliga obtenidos a través del _script_ de Python.
+     * **Euroleague_Stats_per_Game.csv**: fichero csv con las estadísticas de los jugadores de euroliga obtenidos a través del _script_ de Python.
 
 * **README.md**: fichero en formato markdown con la descripción del proyecto.
